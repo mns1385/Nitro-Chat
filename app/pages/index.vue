@@ -6,5 +6,20 @@ import AppHeader from '~/components/index/AppHeader.vue';
     <div class="min-h-screan w-full">
         <!--Header-->
         <AppHeader/>
+
+        <!--title-->
+        <div class="my-5 mx-auto p-2 rounded-xl max-w-md w-auto">
+            <p class="text-center text-md text-gray-200">
+                <span class="text-4xl font-bold text-white">
+                    {{ $t('index.welcome') }}
+                </span>
+                <br>
+                {{ $t('index.title') }}
+                <br><br>
+                <span class="text-gray-400 text-md">
+                    {{ $t('index.title2') }}
+                </span>
+            </p>
+        </div>
     </div>
 </template>
