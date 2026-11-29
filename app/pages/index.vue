@@ -8,7 +8,7 @@ import AppHeader from '~/components/index/AppHeader.vue';
         <AppHeader/>
 
         <!--title-->
-        <div class="my-5 mx-auto p-2 rounded-xl max-w-md w-auto">
+        <div class="my-5 mx-auto p-3 rounded-xl max-w-md w-auto">
             <p class="text-center text-md text-gray-200">
                 <span class="text-4xl font-bold text-white">
                     {{ $t('index.welcome') }}
