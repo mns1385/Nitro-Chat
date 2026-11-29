@@ -15,7 +15,7 @@ let timer: ReturnType<typeof setInterval> | null = null
 onMounted(() => {
     timer = setInterval(() => {
         myMethod()
-    }, 4000)
+    }, 3000)
 })
 
 onUnmounted(() => {
