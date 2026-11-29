@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import AppHeader from '~/components/index/AppHeader.vue';
+import AppView from '~/components/index/AppView.vue';
 </script>
 
 <template>
@@ -21,5 +22,8 @@ import AppHeader from '~/components/index/AppHeader.vue';
                 </span>
             </p>
         </div>
+
+        <!--View aplication-->
+        <AppView/>
     </div>
 </template>
