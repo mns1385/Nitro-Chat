@@ -4,12 +4,15 @@
     "button": {
         "login": "login",
         "logout": "logout",
-        "lang": "languege"
+        "lang": "languege",
+        "getStart": "Get Start"
     },
 
     "index": {
         "welcome": "Welcome",
         "title": "to Nitro Chat",
-        "title2": "For fast, borderless communication with Nitro Chat"
+        "title2": "For fast, borderless communication with Nitro Chat",
+        "title3": "If you don't have an account",
+        "start": "For Start"
     }
 }
