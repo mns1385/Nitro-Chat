@@ -45,5 +45,7 @@ import AppCart from '~/components/index/AppCart.vue';
         <AppView/>
 
         <AppCart/>
+
+        
     </div>
 </template>
