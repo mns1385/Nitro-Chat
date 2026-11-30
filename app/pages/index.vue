@@ -3,6 +3,7 @@ import AppHeader from '~/components/index/AppHeader.vue';
 import AppView from '~/components/index/AppView.vue';
 import AppButton from '~/components/global/AppButton.vue';
 import {ArrowBigRight} from 'lucide-vue-next'
+import AppCart from '~/components/index/AppCart.vue';
 </script>
 
 <template>
@@ -29,8 +30,8 @@ import {ArrowBigRight} from 'lucide-vue-next'
             <p class="text-center text-white text-xl mb-5">
                 {{ $t('index.title3') }}
             </p>
-            <div class="flex items-center justify-between gap-2 max-w-sm px-5 mx-auto">
-                <div class="text-center text-blue-600 text-bold text-xl py-1 px-2 bg-white rounded-xl">
+            <div class="flex items-center justify-center gap-2 max-w-sm px-5 mx-auto">
+                <div class="text-center text-blue-600 mr-10 text-bold text-xl py-1 px-2 bg-white rounded-xl">
                     {{ $t('index.start') }}
                 </div>
                 <ArrowBigRight :size="35" class="text-white py-1 px-3 w-auto bg-green-500 rounded-xl"/>
@@ -42,5 +43,7 @@ import {ArrowBigRight} from 'lucide-vue-next'
 
         <!--View aplication-->
         <AppView/>
+
+        <AppCart/>
     </div>
 </template>

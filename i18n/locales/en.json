@@ -13,6 +13,12 @@
         "title": "to Nitro Chat",
         "title2": "For fast, borderless communication with Nitro Chat",
         "title3": "If you don't have an account",
-        "start": "For Start"
+        "start": "For Start",
+        "secureAuth": "Secure Authentication",
+        "highSecurity": "High Security",
+        "speed": "Speed",
+        "personBot": "Personal Bot",
+        "voiceCall": "Voice Call",
+        "videoCall": "video Call"
     }
 }
