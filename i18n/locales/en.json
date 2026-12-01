@@ -19,6 +19,7 @@
         "speed": "Speed",
         "personBot": "Personal Bot",
         "voiceCall": "Voice Call",
-        "videoCall": "video Call"
+        "videoCall": "video Call",
+        "features": "Features of this version:"
     }
 }

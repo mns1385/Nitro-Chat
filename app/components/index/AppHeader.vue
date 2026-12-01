@@ -35,10 +35,12 @@ const isOpenLang = ref(false)
                 </div>
             </div>
 
-            <AppButton type="next" size="xl" :value="$t('button.login')"
-            class="hidden sm:flex">
-                <UserCircle class="size-xl"/>
-            </AppButton>
+            <NuxtLink to="/auth/login">
+                <AppButton type="next" size="xl" :value="$t('button.login')"
+                class="hidden sm:flex">
+                    <UserCircle class="size-xl"/>
+                </AppButton>
+            </NuxtLink>
             
             <!--mobile login-->
             <AppButton type="next" size="xl" value=""

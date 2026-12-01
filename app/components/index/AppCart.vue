@@ -12,7 +12,7 @@ const carts = ref([
 </script>  
 
 <template>
-    <div class="grid gap-3 grid-cols-2 md:grid-cols-3 w-full max-w-4xl mt-20 mx-auto p-1 border border-white/30 rounded-3xl bg-white/5 backdrop-blur-sm">
+    <div class="grid gap-3 grid-cols-2 md:grid-cols-3 w-full max-w-4xl mt-5 mb-10 mx-auto p-1 border border-white/30 rounded-3xl">
         <div v-for="i in carts">
             <div class="w-auto h-[100px] text-center p-3 rounded-3xl mx-auto border"
             :class="[i.bg, i.border]">
