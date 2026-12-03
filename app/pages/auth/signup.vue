@@ -14,10 +14,10 @@ const steps = ref([stepLang, stepEmail, stepCode, stepProfile, stepPassword])
 
 <template>
     <div class="min-h-dvh w-full flex items-center justify-center p-1">
-        <div class="max-w-lg w-full border border-gray-500 bg-white/10 backdrop-blur-sm rounded-3xl overflow-hidden">
+        <div class="max-w-lg w-full border border-gray-500 bg-white/30 backdrop-blur-sm rounded-3xl overflow-hidden">
             
             <!--Header-->
-            <div class="bg-black/50 backdrop-blur-sm border border-b border-gray-500">
+            <div class="bg-black/60 backdrop-blur-sm border border-b border-gray-500">
                 <h1 class="text-center text-white text-xl font-bold bg-gradient-to-br from-green-700 to-blue-500 p-2">
                     {{ $t('signup.signup') }}
                 </h1>
@@ -25,7 +25,7 @@ const steps = ref([stepLang, stepEmail, stepCode, stepProfile, stepPassword])
             </div>
 
             <!--Steps-->
-            <div>
+            <div class="relative flex items-center justify-center w-full h-[500px]">
                 <component :is="steps[step - 1]"/>
             </div>
         </div>

@@ -1,10 +1,28 @@
 <script setup lang="ts">
-import {UserCircle, SendHorizonal, EarthIcon} from 'lucide-vue-next'
+import {UserCircle, SendHorizonal, EarthIcon, Check} from 'lucide-vue-next'
 import AppButton from '~/components/global/AppButton.vue'
 
 const {locale, locales, setLocale} = useI18n()
 
-const isOpenLang = ref(false)
+const isOpen = ref(false)
+const root = ref<HTMLElement | null>(null)
+
+onClickOutside(root, () => {
+    isOpen.value = false 
+})
+
+const items = computed(() =>
+    locales.value.map(l =>
+        typeof l === 'string' ? { code: l, name: l } : { code: l.code, name: l.name ?? l.code }
+    )
+)
+
+const current = computed(() => items.value.find(i => i.code === locale.value))
+
+async function select(code: string) {
+    await setLocale(code as typeof locale.value)
+    isOpen.value = false
+}
 </script>
 
 <template>
@@ -21,18 +39,31 @@ const isOpenLang = ref(false)
             
         <div class="flex items-center justify-between gap-4">
             <div class="relative">
-                <AppButton type="cancle" size="xl" :value="locale" @click="isOpenLang = !isOpenLang">
+                <AppButton type="cancle" size="xl" :value="locale" @click="isOpen = !isOpen">
                     <EarthIcon class="size-xl"/>
                 </AppButton>
 
-                <div v-if="isOpenLang" 
-                class="absolute mt-1 top-full left-0 bg-gray-300 rounded-xl w-full">
-                    <div v-for="l in locales" 
-                    class="tex-xl text-bold text-center text-gray-800 rounded-xl w-full hover:bg-gray-400 p-1 border-b border-gray-500 transition"
-                    @click="setLocale(l.code); isOpenLang = !isOpenLang">
-                        {{ l.code }}
-                    </div>
-                </div>
+                <Transition enter-active-class="transition duration-150 ease-out" 
+                enter-from-class="opacity-0 -translate-y-1" 
+                leave-active-class="transition duration-100 ease-in"
+                leave-to-class="opacity-0">
+                    <ul v-if="isOpen" role="listbox"
+                    class="absolute right-0 top-full z-20 mt-2 min-w-40 overflow-hidden rounded-xl border border-gray-300 bg-gray-900 border-gray-600 shadow-lg backdrop-blur-sm">
+                        <li v-for="item in items" :key="item.code" role="presentation">
+                            <button type="button" role="option" :aria-selected="item.code === locale"
+                            class="flex w-full items-center gap-2 px-3 py-2 text-start text-sm transition
+                            hover:bg-gray-100 dark:hover:bg-white/10
+                            focus-visible:bg-gray-100 focus-visible:outline-none dark:focus-visible:bg-white/10"
+                            :class="item.code === locale? 'font-medium text-blue-600 dark:text-blue-400' : 'text-gray-800 dark:text-gray-100'"
+                            @click="select(item.code)">
+                                <span>
+                                    {{ item.name }}
+                                </span>
+                                <Check v-if="item.code === locale" class="ms-auto size-4" />
+                            </button>
+                        </li>
+                    </ul>
+                </Transition>
             </div>
 
             <NuxtLink to="/auth/login">
