@@ -14,17 +14,19 @@ const steps = [
 
 <template>
     <div class="flex items-center justify-center gap-1 p-3">
-        <div class="w-[10px] h-[10px] bg-green-500 rounded-full"></div>
-        <div class="w-[20px] h-[2px] rounded-full" :class="step > 1? 'bg-green-500': 'bg-gray-500'"></div>
-        <div class="w-[10px] h-[10px] rounded-full" :class="step > 1? 'bg-green-500': 'bg-gray-500'"></div>
-        <div class="w-[20px] h-[2px] rounded-full" :class="step > 2? 'bg-green-500': 'bg-gray-500'"></div>
-        <div class="w-[10px] h-[10px] rounded-full" :class="step > 2? 'bg-green-500': 'bg-gray-500'"></div>
-        <div class="w-[20px] h-[2px] rounded-full" :class="step > 3? 'bg-green-500': 'bg-gray-500'"></div>
-        <div class="w-[10px] h-[10px] rounded-full" :class="step > 3? 'bg-green-500': 'bg-gray-500'"></div>
-        <div class="w-[20px] h-[2px] rounded-full" :class="step > 4? 'bg-green-500': 'bg-gray-500'"></div>
-        <div class="w-[10px] h-[10px] rounded-full" :class="step > 4? 'bg-green-500': 'bg-gray-500'"></div>
-        <div class="w-[20px] h-[2px] rounded-full" :class="step > 5? 'bg-green-500': 'bg-gray-500'"></div>
-        <div class="w-[10px] h-[10px] rounded-full" :class="step > 5? 'bg-green-500': 'bg-gray-500'"></div>
+        <div v-for="(i, index) in steps" :key="index+1"
+        class="flex items-center justify-center gap-1">
+            <div v-if="index+1 > 1"
+            class="w-[25px] h-[2px] rounded-full" 
+            :class="step > index? 'bg-green-500': 'bg-gray-500'"></div>
+        
+            <div :class="['rounded-full text-white text-center text-sm transition-all',
+                step == index+1? 'w-[20px] h-[20px]': 'w-[10px] h-[10px]',
+                step >= index+1? 'bg-green-500': 'bg-gray-500'
+            ]">
+                {{ step == index+1? step: '' }}
+            </div>
+        </div>
     </div>
     <div class="text-center text-green-500 text-md font-bold pb-1">
         {{ steps[step - 1] }}
