@@ -13,7 +13,7 @@ const steps = [
 </script>
 
 <template>
-    <div class="flex items-center justify-center gap-1 p-3">
+    <div class="flex items-center justify-center gap-1 p-2">
         <div v-for="(i, index) in steps" :key="index+1"
         class="flex items-center justify-center gap-1">
             <div v-if="index+1 > 1"

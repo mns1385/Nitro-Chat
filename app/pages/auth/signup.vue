@@ -9,7 +9,7 @@ const step = ref(1)
         <div class="max-w-lg w-full border border-gray-500 bg-white/10 backdrop-blur-sm rounded-3xl overflow-hidden">
             
             <!--Header-->
-            <div class="bg-white/20 backdrop-blur-sm border border-b border-gray-500">
+            <div class="bg-black/50 backdrop-blur-sm border border-b border-gray-500">
                 <h1 class="text-center text-white text-xl font-bold bg-gradient-to-br from-green-700 to-blue-500 p-2">
                     {{ $t('signup.signup') }}
                 </h1>
