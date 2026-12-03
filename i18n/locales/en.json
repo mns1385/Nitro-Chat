@@ -5,7 +5,10 @@
         "login": "login",
         "logout": "logout",
         "lang": "languege",
-        "getStart": "Get Start"
+        "getStart": "Get Start",
+        "next": "Next",
+        "back": "Back",
+        "cancle": "Cancle"
     },
 
     "index": {
@@ -30,6 +33,8 @@
         "enterEmail": "Enter Email",
         "verifyCode": "Verify Code",
         "setProfile": "Set Profile",
-        "setPass": "Set Password"
+        "setPass": "Set Password",
+        "email": "Email",
+        "sendCode": "Send Code"
     }
 }

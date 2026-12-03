@@ -70,11 +70,11 @@ const signupStore = useSignupStore()
         </Transition>
     </div>
 
-    <div class="absolute bottom-0 flex items-center justify-between w-full p-5">
-        <AppButton value="Cancle" type="cancle" size="md" @click="navigateTo('/')">
+    <div class="absolute bottom-0 flex items-center justify-between w-full p-5" dir="ltr">
+        <AppButton :value="$t('button.cancle')" type="cancle" size="md" @click="navigateTo('/')">
             <ArrowLeft/>
         </AppButton>
-        <AppButton value="Next" type="next" size="md" @click="signupStore.nextStep()">
+        <AppButton :value="$t('button.next')" type="next" size="md" @click="signupStore.nextStep()">
             <ArrowRight/>
         </AppButton>
     </div>

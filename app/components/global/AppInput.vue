@@ -26,7 +26,7 @@ const inputType = computed(() =>
 <template>
     <div class="w-full">
         <label v-if="label" :for="id"
-        class="mb-1 block text-sm font-medium text-gray-700 dark:text-gray-200">
+        class="mb-1 block text-md font-medium text-gray-700 dark:text-gray-200">
             {{ label }}
         </label>
 

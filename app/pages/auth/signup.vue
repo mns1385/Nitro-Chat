@@ -14,11 +14,9 @@ const steps = ref([stepLang, stepEmail, stepCode, stepProfile, stepPassword])
 
 const signupStore = useSignupStore()
 
-const handlePopState = () => {
+onUnmounted(() => {
     signupStore.step = 1
-}
-
-window.addEventListener('popstate', handlePopState)
+})
 </script>
 
 <template>
