@@ -6,10 +6,14 @@ import stepEmail from '~/components/auth/sign-up/stepEmail.vue';
 import stepCode from '~/components/auth/sign-up/stepCode.vue';
 import stepProfile from '~/components/auth/sign-up/stepProfile.vue';
 import stepPassword from '~/components/auth/sign-up/stepPassword.vue';
+import { useSignupStore } from '~/stores/auth/signup';
 
-const step = ref(1)
+
 
 const steps = ref([stepLang, stepEmail, stepCode, stepProfile, stepPassword])
+
+const signupStore = useSignupStore()
+
 </script>
 
 <template>
@@ -21,12 +25,12 @@ const steps = ref([stepLang, stepEmail, stepCode, stepProfile, stepPassword])
                 <h1 class="text-center text-white text-xl font-bold bg-gradient-to-br from-green-700 to-blue-500 p-2">
                     {{ $t('signup.signup') }}
                 </h1>
-                <AppStep :step="step"/>
+                <AppStep :step="signupStore.step"/>
             </div>
 
             <!--Steps-->
             <div class="relative flex items-center justify-center w-full h-[500px]">
-                <component :is="steps[step - 1]"/>
+                <component :is="steps[signupStore.step - 1]"/>
             </div>
         </div>
     </div>
