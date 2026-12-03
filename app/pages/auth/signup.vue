@@ -1,7 +1,15 @@
 <script setup lang="ts">
+import {ref} from 'vue'
 import AppStep from '~/components/auth/sign-up/AppStep.vue';
+import stepLang from '~/components/auth/sign-up/stepLang.vue';
+import stepEmail from '~/components/auth/sign-up/stepEmail.vue';
+import stepCode from '~/components/auth/sign-up/stepCode.vue';
+import stepProfile from '~/components/auth/sign-up/stepProfile.vue';
+import stepPassword from '~/components/auth/sign-up/stepPassword.vue';
 
 const step = ref(1)
+
+const steps = ref([stepLang, stepEmail, stepCode, stepProfile, stepPassword])
 </script>
 
 <template>
@@ -18,7 +26,7 @@ const step = ref(1)
 
             <!--Steps-->
             <div>
-                <button @click="step++" class="bg-gray-500">click</button>
+                <component :is="steps[step - 1]"/>
             </div>
         </div>
     </div>
