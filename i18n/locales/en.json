@@ -21,5 +21,10 @@
         "voiceCall": "Voice Call",
         "videoCall": "video Call",
         "features": "Features of this version:"
+    },
+
+    "signup": {
+        "signup": "Sign Up",
+        "step": "Step"
     }
 }
