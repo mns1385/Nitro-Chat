@@ -25,6 +25,11 @@
 
     "signup": {
         "signup": "Sign Up",
-        "step": "Step"
+        "step": "Step",
+        "setLang": "Select Languege",
+        "enterEmail": "Enter Email",
+        "verifyCode": "Verify Code",
+        "setProfile": "Set Profile",
+        "setPass": "Set Password"
     }
 }

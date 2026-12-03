@@ -4,11 +4,11 @@ const props = defineProps<{
 }>()
 
 const steps = [
-    'select Languege',
-    'Enter Email',
-    'Verify Code',
-    'Set Profile',
-    'Set Password'
+    $t('signup.setLang'),
+    $t('signup.enterEmail'),
+    $t('signup.verifyCode'),
+    $t('signup.setProfile'),
+    $t('signup.setPass')
 ]
 </script>
 

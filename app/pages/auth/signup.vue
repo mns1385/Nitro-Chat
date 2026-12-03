@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import AppStep from '~/components/auth/sign-up/AppStep.vue';
 
-const step = ref(3)
+const step = ref(1)
 </script>
 
 <template>
