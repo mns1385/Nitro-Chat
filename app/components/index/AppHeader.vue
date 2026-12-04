@@ -17,7 +17,7 @@ import AppSetLang from '~/components/global/AppSetLang.vue';
         </div>
 
             
-        <div class="flex items-center justify-between gap-4">
+        <div class="flex items-center justify-between gap-2">
             <AppSetLang width="100px" maxWidth="auto" label=""/>
 
             <NuxtLink to="/auth/login">
@@ -32,7 +32,9 @@ import AppSetLang from '~/components/global/AppSetLang.vue';
             <!--mobile login-->
             <AppButton type="next" size="md" value="" maxWidth="auto" width="full" 
             class="felx sm:hidden">
-                <UserCircle class="size-lg"/>
+                <template #slot-1>
+                    <UserCircle/>
+                </template>
             </AppButton>
         </div>
     </div>
