@@ -14,7 +14,7 @@ const isLoading = ref(false)
         <AppInput :label="$t('signup.email')"/>
 
         <!--Messages error and succes-->
-        <div class="w-full h-[200px] mt-10">
+        <div class="mt-10">
 
         </div>
     </div>

@@ -31,7 +31,7 @@ onUnmounted(() => {
             </div>
 
             <!--Steps-->
-            <div class="relative flex items-center justify-center w-full h-[500px]">
+            <div class="relative w-full h-[500px]">
                 <component :is="steps[signupStore.step - 1]"/>
             </div>
         </div>
