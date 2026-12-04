@@ -1,6 +1,5 @@
 <script setup lang="ts">
-import { Languages, Check, ChevronDown, ArrowLeft, ArrowRight } from 'lucide-vue-next'
-import { useSignupStore } from '~/stores/auth/signup'
+import { Languages, Check, ChevronDown } from 'lucide-vue-next'
 
 const { locale, locales, setLocale } = useI18n()
 
@@ -8,7 +7,7 @@ const isOpen = ref(false)
 const root = ref<HTMLElement | null>(null)
 
 onClickOutside(root, () => {
-    isOpen.value = false 
+    isOpen.value = false
 })
 
 const items = computed(() =>
@@ -23,8 +22,6 @@ async function select(code: string) {
     await setLocale(code as typeof locale.value)
     isOpen.value = false
 }
-
-const signupStore = useSignupStore()
 </script>
 
 <template>
@@ -68,14 +65,5 @@ const signupStore = useSignupStore()
                 </li>
             </ul>
         </Transition>
-    </div>
-
-    <div class="absolute bottom-0 flex items-center justify-between w-full p-5" dir="ltr">
-        <AppButton :value="$t('button.cancle')" type="cancle" size="md" @click="navigateTo('/')">
-            <ArrowLeft/>
-        </AppButton>
-        <AppButton :value="$t('button.next')" type="next" size="md" @click="signupStore.nextStep()">
-            <ArrowRight/>
-        </AppButton>
     </div>
 </template>

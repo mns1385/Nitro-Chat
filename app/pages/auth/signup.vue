@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import {ref} from 'vue'
 import AppStep from '~/components/auth/sign-up/AppStep.vue';
-import stepLang from '~/components/auth/sign-up/stepLang.vue';
 import stepEmail from '~/components/auth/sign-up/stepEmail.vue';
 import stepCode from '~/components/auth/sign-up/stepCode.vue';
 import stepProfile from '~/components/auth/sign-up/stepProfile.vue';
@@ -10,7 +9,7 @@ import { useSignupStore } from '~/stores/auth/signup';
 
 
 
-const steps = ref([stepLang, stepEmail, stepCode, stepProfile, stepPassword])
+const steps = ref([stepEmail, stepCode, stepProfile, stepPassword])
 
 const signupStore = useSignupStore()
 

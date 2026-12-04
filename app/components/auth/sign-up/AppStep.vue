@@ -4,7 +4,6 @@ const props = defineProps<{
 }>()
 
 const steps = [
-    $t('signup.setLang'),
     $t('signup.enterEmail'),
     $t('signup.verifyCode'),
     $t('signup.setProfile'),
