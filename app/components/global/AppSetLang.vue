@@ -32,8 +32,8 @@ async function select(code: string) {
 
         <!--Set Lang-->
         <button type="button"
-        class="flex items-center justify-between w-[300px] gap-2 rounded-xl border border-gray-600 bg-gray-900 px-3 py-2 text-sm text-gray-300 transition 
-        hover:bg-gray-950
+        class="flex items-center justify-between w-[300px] gap-2 rounded-xl border border-gray-600 bg-gray-800 px-3 py-2 text-sm text-gray-300 transition 
+        hover:bg-gray-900
         focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/60"
         aria-haspopup="listbox" :aria-expanded="isOpen" @click="isOpen = !isOpen">
             <div class="flex items-center justify-center gap-2">

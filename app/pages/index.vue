@@ -36,7 +36,7 @@ import AppCart from '~/components/index/AppCart.vue';
                 </div>
                 <ArrowBigRight :size="35" class="text-white py-1 px-3 w-auto bg-green-500 rounded-xl"/>
                 <NuxtLink to="/auth/signup">
-                    <AppButton :value="$t('button.getStart')" type="confirm" size="xl">
+                    <AppButton :value="$t('button.getStart')" type="confirm" size="xl" max-width="auto" width="full">
                     </AppButton>
                 </NuxtLink>
             </div>

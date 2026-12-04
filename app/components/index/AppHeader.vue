@@ -39,8 +39,8 @@ async function select(code: string) {
             
         <div class="flex items-center justify-between gap-4">
             <div class="relative">
-                <AppButton type="cancle" size="xl" :value="locale" @click="isOpen = !isOpen">
-                    <EarthIcon class="size-xl"/>
+                <AppButton type="cancle" size="md"] :value="locale" @click="isOpen = !isOpen" maxWidth="auto" width="full">
+                    <EarthIcon class="size-md"/>
                 </AppButton>
 
                 <Transition enter-active-class="transition duration-150 ease-out" 
@@ -67,16 +67,16 @@ async function select(code: string) {
             </div>
 
             <NuxtLink to="/auth/login">
-                <AppButton type="next" size="xl" :value="$t('button.login')"
+                <AppButton type="next" size="md" :value="$t('button.login')" maxWidth="auto" width="full"
                 class="hidden sm:flex">
-                    <UserCircle class="size-xl"/>
+                    <UserCircle class="size-md"/>
                 </AppButton>
             </NuxtLink>
             
             <!--mobile login-->
-            <AppButton type="next" size="xl" value=""
+            <AppButton type="next" size="md" value="" maxWidth="auto" width="full" 
             class="felx sm:hidden">
-                <UserCircle class="size-xl"/>
+                <UserCircle class="size-md"/>
             </AppButton>
         </div>
     </div>
