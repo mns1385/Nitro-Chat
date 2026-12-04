@@ -16,7 +16,7 @@ const isLoading = ref(false)
         <div></div>
     </div>
 
-    <div class="absolute bottom-0 p-5 flex items-center justify-between w-full gap-5">
+    <div class="absolute bottom-0 p-5 flex items-center justify-between w-full gap-5" dir="ltr">
         <AppButton :value="$t('button.cancle')" type="cancle" size="md" @click="navigateTo('/')" maxWidth="full" width="full">
             <template #slot-1>
                 <ArrowLeft/>
