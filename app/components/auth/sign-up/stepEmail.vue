@@ -13,7 +13,10 @@ const isLoading = ref(false)
         <AppSetLang width="full" maxWidth="md" :label="$t('signup.setLang')" class="mb-10"/>
         <AppInput :label="$t('signup.email')"/>
 
-        <div></div>
+        <!--Messages error and succes-->
+        <div class="w-full h-[200px] mt-10">
+
+        </div>
     </div>
 
     <div class="absolute bottom-0 p-5 flex items-center justify-between w-full gap-5" dir="ltr">
