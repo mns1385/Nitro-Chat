@@ -1,9 +1,11 @@
 <script setup lang="ts">
 import { useSignupStore } from '~/stores/auth/signup';
-import { ArrowLeft } from 'lucide-vue-next';
+import { ArrowLeft, Loader } from 'lucide-vue-next';
 import AppSetLang from '~/components/global/AppSetLang.vue';
 
 const signupStore = useSignupStore()
+
+const isLoading = ref(false)
 </script>
 
 <template>
@@ -16,8 +18,9 @@ const signupStore = useSignupStore()
         <AppButton :value="$t('button.cancle')" type="cancle" size="md" @click="navigateTo('/')" maxWidth="full" width="full">
             <ArrowLeft/>
         </AppButton>
-        <AppButton :value="$t('signup.sendCode')" type="confirm" size="md" maxWidth="full" width="full">
-            
+        <AppButton :value="isLoading? $t('signup.sending'): $t('signup.sendCode')" type="confirm" size="md" maxWidth="full" width="full"
+        @click="isLoading = !isLoading">
+            <Loader v-if="isLoading" class="animate-spin"/>
         </AppButton>
     </div>
 </template>

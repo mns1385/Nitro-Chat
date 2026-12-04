@@ -35,6 +35,7 @@
         "setProfile": "Set Profile",
         "setPass": "Set Password",
         "email": "Email",
-        "sendCode": "Send Code"
+        "sendCode": "Send Code",
+        "sending": "Sending..."
     }
 }
