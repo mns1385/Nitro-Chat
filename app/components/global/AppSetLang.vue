@@ -22,19 +22,24 @@ async function select(code: string) {
     await setLocale(code as typeof locale.value)
     isOpen.value = false
 }
+
+const props = defineProps<{
+    maxWidth: string
+    width: string
+    label: string
+}>()
 </script>
 
 <template>
-    <div ref="root" class="relative inline-block" @keydown.esc="isOpen = false">
-        <h1 class="text-white mb-3 text-md">
-            {{ $t('signup.setLang') + ' :' }}
+    <div ref="root" class="relative" @keydown.esc="isOpen = false">
+        <h1 class="text-white mb-2 text-md" v-if="props.label">
+            {{ props.label }}
         </h1>
 
         <!--Set Lang-->
-        <button type="button"
-        class="flex items-center justify-between w-[300px] gap-2 rounded-xl border border-gray-600 bg-gray-800 px-3 py-2 text-sm text-gray-300 transition 
-        hover:bg-gray-900
-        focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/60"
+        <button class="flex items-center justify-between gap-2 rounded-xl border border-gray-600 bg-gray-800 px-3 py-2 text-sm text-gray-300 transition 
+        hover:bg-gray-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+        :class="[`max-w-${props.maxWidth}`, `w-${props.width}`]"
         aria-haspopup="listbox" :aria-expanded="isOpen" @click="isOpen = !isOpen">
             <div class="flex items-center justify-center gap-2">
                 <Languages class="size-5"/>

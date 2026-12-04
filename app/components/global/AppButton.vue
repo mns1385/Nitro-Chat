@@ -28,11 +28,12 @@ const classType = computed(() => {
 </script>
 
 <template>
-    <button class="flex items-center justify-bitween gap-2 py-2 px-3 transition"
+    <button class="flex items-center justify-center gap-2 py-2 px-3 transition"
     :class="[classType, props.value? 'rounded-xl': 'rounded-full', `max-w-${props.width}`, `w-${props.width}`]">
-        <slot/>
+        <slot name="slot-1"/>
         <span class="text-center w-full" :class="[`text-${props.size}`]" v-if="props.value">
             {{ props.value }}
         </span>
+        <slot name="slot-2"/>
     </button>
 </template>

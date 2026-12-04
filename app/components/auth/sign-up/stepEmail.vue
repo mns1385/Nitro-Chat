@@ -10,17 +10,23 @@ const isLoading = ref(false)
 
 <template>
     <div class="w-full p-10">
-        <AppSetLang class="mb-20"/>
+        <AppSetLang width="full" maxWidth="md" :label="$t('signup.setLang')" class="mb-10"/>
         <AppInput :label="$t('signup.email')"/>
+
+        
     </div>
 
     <div class="absolute bottom-0 p-5 flex items-center justify-between w-full gap-5">
         <AppButton :value="$t('button.cancle')" type="cancle" size="md" @click="navigateTo('/')" maxWidth="full" width="full">
-            <ArrowLeft/>
+            <template #slot-1>
+                <ArrowLeft/>
+            </template>
         </AppButton>
         <AppButton :value="isLoading? $t('signup.sending'): $t('signup.sendCode')" type="confirm" size="md" maxWidth="full" width="full"
         @click="isLoading = !isLoading">
-            <Loader v-if="isLoading" class="animate-spin"/>
+            <template #slot-1>
+                <Loader v-if="isLoading" class="animate-spin"/>
+            </template>
         </AppButton>
     </div>
 </template>
